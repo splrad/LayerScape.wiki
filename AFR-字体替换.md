@@ -1,5 +1,3 @@
-# AFR 字体替换
-
 AFR（Auto Font Replacement）是 LayerScape 当前内置的缺失字体修复功能。它在打开图纸时检查字体资源，并尝试用已配置的可用字体恢复文字显示。
 
 <p align="center">
